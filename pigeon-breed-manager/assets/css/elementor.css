@@ -1,0 +1,9 @@
+/* Elementor Widget specific styling */
+.pbm-elementor-widget {
+	direction: rtl;
+	text-align: right;
+}
+.pbm-elementor-search-filter select {
+	background-color: #fff;
+	cursor: pointer;
+}

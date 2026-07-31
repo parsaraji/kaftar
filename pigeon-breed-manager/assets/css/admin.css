@@ -1,0 +1,45 @@
+/* Pigeon Breed Manager - Admin CSS */
+.pbm-meta-box-wrapper {
+	padding: 10px 0;
+	direction: rtl;
+	text-align: right;
+}
+.pbm-meta-box-wrapper.grid-layout {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 15px;
+}
+.pbm-meta-field {
+	margin-bottom: 15px;
+}
+.pbm-meta-field.full-width {
+	grid-column: span 2;
+}
+.pbm-meta-field label {
+	display: block;
+	font-weight: bold;
+	margin-bottom: 5px;
+}
+.pbm-image-preview img, .pbm-file-preview {
+	max-width: 150px;
+	height: auto;
+	margin-top: 10px;
+	border: 1px solid #ccc;
+	padding: 4px;
+	background: #fff;
+	display: block;
+}
+.pbm-gallery-preview .g-item {
+	display: inline-block;
+	margin-right: 10px;
+	margin-bottom: 10px;
+}
+.pbm-gallery-preview .g-item img {
+	border: 1px solid #ddd;
+	padding: 3px;
+	background: #fff;
+}
+.pbm-admin-wrap table.form-table th {
+	font-weight: bold;
+	width: 250px;
+}
